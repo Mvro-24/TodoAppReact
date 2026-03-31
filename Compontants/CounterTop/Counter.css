@@ -1,0 +1,79 @@
+.HeadOfCounter{
+    display: flex;
+    gap: 10px;
+    margin: 20px auto;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    text-align: center;
+    width: 40%;
+    height: 100px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.HeadOfCounter h1 span{
+    transition: 0.4s;
+    animation: upper 0.4s;
+}
+.HeadOfCounter button{
+    padding: 5px 20px;
+    font-family: 'Roboto';
+    border: none;
+    font-weight: bolder;
+    font-size: 20px;
+    transition: 0.4s;
+    cursor: pointer;
+    border-radius: 6px;
+}
+.HeadOfCounter button:hover{
+    animation: move 0.3s ;
+    background-color: transparent;
+    border: 1px solid black;
+}
+.HeadOfCounter button:active{
+    scale: 1.1;
+
+}
+
+@keyframes move{
+    0%{
+        transform: scale(0.9);
+
+    }
+
+    50%{
+        transform: scale(1.1);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+}
+
+@keyframes upper{
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-10px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+    
+}
+
+@media (max-width: 768px) {
+    .HeadOfCounter{
+        display: block;
+        margin: 15px;
+        height: auto;
+        padding: 10px;
+        width: 100%;
+        margin:10px auto;
+        margin-bottom: 20px;
+    }
+    .HeadOfCounter button{
+        margin: 10px;
+    }
+
+}

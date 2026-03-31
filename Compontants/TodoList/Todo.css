@@ -1,0 +1,84 @@
+.top{
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    justify-content: center;
+    margin:  auto;
+    padding: 80px 10px ;
+    border-radius: 50px;
+    width: 30%;
+    gap: 20px;
+}
+.top h1{
+    text-align: center;
+
+}
+.inside-top {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    padding: 10px;
+    align-items: center;
+}
+.inside-top button,.top ul li button{
+    padding: 8px 20px;
+    font-family: 'Roboto';
+    border: none;
+    font-weight: bolder;
+    transition: 0.4s;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+.inside-top input{
+    width: 60%;
+    height: 30px;
+    border-radius: 5px;
+    font-weight: bolder;
+    font-size: 15px;
+    padding: 10px;
+    margin: 0 2px;
+    border: 1px solid rgba(0,0,0,0.2);
+}
+.top ul li button{padding: 5px 15px;}
+.inside-top button:hover,.top ul li button:hover{
+    animation: move 0.3s ;
+    background-color: transparent;
+    border: 1px solid black;
+}
+
+.top ul{
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bolder;
+    list-style: none;
+    
+}
+
+.top ul li{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgba(0,0,0,0.2);
+    margin: 20px ;
+    padding: 10px;
+    transition: 0.4s;
+}
+
+.top ul li:hover{
+    cursor: pointer;
+    transform: scale(1);
+}
+.top ul:hover li:not(:hover){
+ transform: scale(0.9);
+  opacity: 0.5;
+}
+.top li:active{
+    animation: upper 0.3s;
+}
+
+@media (max-width: 768px) {
+    .top{
+        width: 95%;
+    }
+
+}
